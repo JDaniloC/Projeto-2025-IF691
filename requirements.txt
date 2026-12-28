@@ -46,7 +46,7 @@ langchain-experimental==0.3.4
 langchain-google-genai==2.1.2
 langchain-huggingface==0.1.2
 langchain-openai==0.3.12
-langchain-text-splitters==0.3.8
+langchain-text-splitters==0.3.9
 langchainhub==0.1.20
 langsmith==0.1.147
 marshmallow==3.26.1
